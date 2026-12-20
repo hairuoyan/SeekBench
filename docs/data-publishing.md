@@ -1,10 +1,9 @@
 # Separate code and dataset releases
 
-The GitHub checkout pins the private Hugging Face dataset in `dataset-requirement.json`. Use Python 3.12 and an account with read access to the dataset. From the root of a fresh code checkout:
+The GitHub checkout pins the public Hugging Face dataset in `dataset-requirement.json`. Use Python 3.12 from the root of a fresh code checkout (optional: run `hf auth login` first to avoid anonymous Hugging Face Hub rate limits):
 
 ```sh
 python3 -m pip install 'huggingface-hub==1.3.5'
-hf auth login
 python3 ci/release/ensure_dataset.py --repo . --download
 ```
 
@@ -38,4 +37,4 @@ Use the [dataset lifecycle protocol](dataset-lifecycle.md) for fixed releases, r
 
 These preparation commands make no network uploads, create no remote repository and do not require account credentials. Actual publication is a separate action against a specified repository using an account with write permission. Never put a token in the release tree or command-line arguments.
 
-The manual source and review workflows require a Hugging Face token scoped to reading this dataset, configured as the GitHub Actions secret `SEEKBENCH_DATASET_READ_TOKEN`. Review execution also requires its configured model provider credentials. The regular fixture regression runs without these credentials.
+The manual source and review workflows read the public dataset directly; optionally configure the GitHub Actions secret `SEEKBENCH_DATASET_READ_TOKEN` to avoid Hugging Face rate limits or when pointing to a private mirror. Review execution also requires its configured model provider credentials. The regular fixture regression runs without these credentials.

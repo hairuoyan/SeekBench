@@ -1,8 +1,8 @@
 {
-  "dataset_version": "0.1.0-rc.2",
+  "dataset_version": "0.1.0",
   "task_count": 42,
   "source_content_sha256": "c412788a31d5b2dbd05c7e716297e8aa022ec30d524fafff9b666ac04f0b83e3",
-  "dataset_status": "DRAFT",
+  "dataset_status": "PUBLIC",
   "hf_repository": "canxiusi/SeekBench",
-  "hf_revision": "85267a4b948915333ceb6c2baf871bffbd54e45a"
+  "hf_revision": "9937f1d884a1acbc3a99851f563d4a094dfdcec7"
 }

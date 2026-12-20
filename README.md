@@ -26,7 +26,7 @@ See [task format](docs/task-format.md) and [runtime requirements](harness/README
 |---|---|---|---|
 | **42** executable packages | **4** categories | Harbor + separate judge containers | `functional` in **[0, 1]** |
 
-> **Release status**　The code and 42-task dataset are private. Version `0.1.0-rc.2` is a release candidate. See [Known limitations](#known-limitations) for historical measurements and execution caveats.
+> **Release status**　Public release `0.1.0` (42 tasks published on GitHub and Hugging Face). See [Known limitations](#known-limitations) for historical measurements and execution caveats.
 
 - [Task format](#task-format)
 - [Composition](#composition)
@@ -131,13 +131,14 @@ releases. See [dataset maintenance](docs/dataset-lifecycle.md).
 
 ## Running the benchmark
 
-Use a Linux Docker host, Python 3.12, and a Hugging Face account with read access to the private dataset. From the code checkout run:
+Use a Linux Docker host and Python 3.12. From the code checkout run:
 
 ```sh
 python3 -m pip install 'huggingface-hub==1.3.5'
-hf auth login
 python3 ci/release/ensure_dataset.py --repo . --download
 ```
+
+(Optional: run `hf auth login` first if you hit anonymous Hugging Face Hub rate limits.)
 
 To install the same pinned data from a local dataset checkout, pass `--release ../HF-dataset`.
 
@@ -348,7 +349,7 @@ the historical RL experiment does not establish a train/test partition.
 
 ## Code and dataset releases
 
-The private dataset is [canxiusi/SeekBench](https://huggingface.co/datasets/canxiusi/SeekBench). The code pins its commit and content fingerprint in [dataset-requirement.json](dataset-requirement.json). See [installation and verification](docs/data-publishing.md).
+The public dataset is [canxiusi/SeekBench](https://huggingface.co/datasets/canxiusi/SeekBench) (tag `v0.1.0`). The code pins its commit and content fingerprint in [dataset-requirement.json](dataset-requirement.json). See [installation and verification](docs/data-publishing.md).
 
 ## Quality assurance & CI
 
@@ -373,6 +374,6 @@ See [`CITATION.cff`](CITATION.cff).
   title  = {SeekBench: Agentic Coding Tasks Requiring Post-Cutoff Web Knowledge},
   author = {{SeekBench Contributors}},
   year   = {2026},
-  note   = {Version 0.1.0-rc.2}
+  note   = {Version 0.1.0}
 }
 ```

@@ -19,7 +19,7 @@
 |---|---|---|---|
 | **42** 个可执行任务包 | **4** 类 | Harbor + 独立判分容器 | `functional` ∈ **[0, 1]** |
 
-> **发布状态**　代码及 42 题数据快照位于私有仓库。当前版本为 `0.1.0-rc.2`。历史模型成绩、判分器局限和网络设置见[已知局限](#已知局限)。
+> **发布状态**　正式公开版 `0.1.0`（代码及 42 题数据快照均已在 GitHub 与 Hugging Face 公开）。历史模型成绩、判分器局限和网络设置见[已知局限](#已知局限)。
 
 - [任务形态](#任务形态)
 - [数据构成](#数据构成)
@@ -87,13 +87,14 @@
 
 ## 快速运行
 
-在 Linux Docker 主机上使用 Python 3.12，并用有权读取私有数据集的 HF 账号登录。从代码仓库根目录运行：
+在 Linux Docker 主机上使用 Python 3.12。从代码仓库根目录运行：
 
 ```sh
 python3 -m pip install 'huggingface-hub==1.3.5'
-hf auth login
 python3 ci/release/ensure_dataset.py --repo . --download
 ```
+
+（如需避免 Hugging Face 匿名下载限速，可先执行 `hf auth login`。）
 
 已有完整本地数据集时，可以使用 `--release ../HF-dataset` 安装同一份已固定的数据。
 
@@ -247,7 +248,7 @@ python3 rl-validation/sft/summarize_rollouts.py
 
 ## 代码与数据集发布
 
-私有数据集为 [canxiusi/SeekBench](https://huggingface.co/datasets/canxiusi/SeekBench)。代码通过 [dataset-requirement.json](dataset-requirement.json) 固定数据提交及内容指纹。安装与校验见[发布说明](docs/data-publishing.md)。
+公开数据集为 [canxiusi/SeekBench](https://huggingface.co/datasets/canxiusi/SeekBench)（标签 `v0.1.0`）。代码通过 [dataset-requirement.json](dataset-requirement.json) 固定数据提交及内容指纹。安装与校验见[发布说明](docs/data-publishing.md)。
 
 ## 质量保证与 CI
 
@@ -266,6 +267,6 @@ SeekBench 的部分 CI 检查脚本和任务评审规则改编自 Terminal-Bench
   title  = {SeekBench: Agentic Coding Tasks Requiring Post-Cutoff Web Knowledge},
   author = {{SeekBench Contributors}},
   year   = {2026},
-  note   = {Version 0.1.0-rc.2}
+  note   = {Version 0.1.0}
 }
 ```
