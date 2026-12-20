@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Reject explicit online pytest tooling installs in separate-verifier test.sh.
 
 Aligns with TBS check-verifier-tooling-baked at 48c413db; independently

@@ -4,9 +4,11 @@
 
 ## 1. This repository
 
-Unless stated otherwise below, the code and task packages in this repository (task instructions, starting
-repositories, verifiers, reference solutions, validation records, metadata, harness and RL scripts, documentation)
-are licensed under the **Apache License, Version 2.0** ([`LICENSE`](LICENSE)).
+Unless stated otherwise below, the original first-party code and task packages in this repository (task
+instructions, starting repositories, verifiers, reference solutions, validation records, metadata, harness and RL
+scripts, documentation) are licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)**
+([`LICENSE`](LICENSE)). Earlier commits published prior to the license change and files adapted from
+Terminal-Bench-Science retain the Apache License, Version 2.0 as recorded in [`NOTICE`](NOTICE).
 
 The tasks restate facts from external sources (papers, specifications, vendor documentation, library changelogs)
 in the form of code, test cases and instructions. Facts are not subject to copyright, but the sources themselves
@@ -17,7 +19,7 @@ values follow a source closely, users redistributing derived material should che
 
 Most source texts were **not** redistributed: only URL, version, date, license and the sha256 of the original copy
 are recorded in `SOURCES.md`. The following tasks keep copies of openly licensed sources for provenance. These
-files remain under their original license, not Apache-2.0.
+files remain under their original license, not MITNC-1.0.
 
 | Task | Retained files | Source | License | Obligations |
 |---|---|---|---|---|

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # SeekBench: (re)generate the static-check regression fixtures owned by
 # this script -- pass-static-minimal/ and the fail-static-* fixtures of the ten
 # checks adapted from Terminal-Bench-Science (canary, dockerfile-references,

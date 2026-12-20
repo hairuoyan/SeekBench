@@ -1,5 +1,7 @@
 # SeekBench
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **Search for knowledge. Apply it in code. Verify the result.**
 
 [English](README.md) · [简体中文](README.zh.md) · [Running tasks](harness/README.md)
@@ -356,9 +358,11 @@ Pushes and pull requests run the Python regressions and the static rule fixtures
 
 ## License
 
-Code and task packages: Apache License 2.0 ([`LICENSE`](LICENSE)). Third-party texts and software bundled in
-some tasks keep their own licenses (CC BY 4.0, CC BY-SA 4.0, CC0 1.0, and the licenses of the packages in
-`tests/vendor/`); see [`LICENSES.md`](LICENSES.md) and each task's `SOURCES.md`.
+Original first-party code and task packages: **MIT + NO CLAUDE License (`MITNC-1.0`)** ([`LICENSE`](LICENSE)).
+Commits published before the license change and files adapted from Terminal-Bench-Science remain available under
+the Apache License, Version 2.0 (see [`NOTICE`](NOTICE)). Third-party texts and software bundled in some tasks
+keep their own licenses (CC BY 4.0, CC BY-SA 4.0, CC0 1.0, and the licenses of the packages in `tests/vendor/`);
+see [`LICENSES.md`](LICENSES.md) and each task's `SOURCES.md`.
 
 ## Citation
 

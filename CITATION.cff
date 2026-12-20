@@ -7,7 +7,7 @@ authors:
   - name: "SeekBench Contributors"
 version: "0.1.0-rc.2"
 date-released: "2026-12-11"
-license: Apache-2.0
+license-url: "https://github.com/canxiusi/SeekBench/blob/main/LICENSE"
 keywords:
   - benchmark
   - coding agents

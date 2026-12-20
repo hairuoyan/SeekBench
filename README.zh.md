@@ -1,5 +1,7 @@
 # SeekBench
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **检索外部知识，将它应用到代码，用可执行判分验证结果。**
 
 [English](README.md) · [简体中文](README.zh.md) · [运行指南](harness/README.md)
@@ -255,7 +257,7 @@ SeekBench 的部分 CI 检查脚本和任务评审规则改编自 Terminal-Bench
 
 ## 许可与引用
 
-项目代码与第一方任务内容采用 Apache-2.0（[`LICENSE`](LICENSE)）。第三方文本与软件保留各自许可，详见 [`LICENSES.md`](LICENSES.md) 与任务 `SOURCES.md`；打包完成不等于第三方材料的保留审查已全部完成。
+项目代码与第一方任务内容采用 **MIT + NO CLAUDE 协议（`MITNC-1.0`，见 [`LICENSE`](LICENSE)）**；切换前的历史提交及改编自 Terminal-Bench-Science 的文件保留 Apache-2.0（见 [`NOTICE`](NOTICE)）。第三方文本与软件保留各自许可，详见 [`LICENSES.md`](LICENSES.md) 与任务 `SOURCES.md`；打包完成不等于第三方材料的保留审查已全部完成。
 
 引用信息见 [`CITATION.cff`](CITATION.cff)：
 

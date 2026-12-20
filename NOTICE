@@ -1,9 +1,28 @@
 SeekBench
-Copyright 2026 SeekBench Contributors
+Copyright (c) 2026 SeekBench Contributors
 
-This product is licensed under the Apache License, Version 2.0 (see LICENSE).
-Third-party texts and software bundled in individual tasks keep their own
-licenses; see LICENSES.md and each task's SOURCES.md.
+LICENSING OF THIS REPOSITORY
+
+1. Current license.
+   Original first-party code, task packages, documentation, and commits
+   merged after commit 5a7d27f (2026-12-11) are licensed under the
+   MIT + NO CLAUDE License (MITNC-1.0, SPDX identifier LicenseRef-MITNC-1.0;
+   see LICENSE).
+
+2. Earlier commits and contributions.
+   Versions and contributions published in canxiusi/SeekBench up to and
+   including commit 5a7d27f (2026-12-11) were distributed under the Apache
+   License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0) and
+   remain available under that license. Nothing in LICENSE takes away the
+   rights already granted under Apache-2.0 for those earlier commits.
+
+   Full hash of the reference commit:
+   5a7d27f65d2bc208f4353de3cde87e7e2651699a
+
+3. Third-party texts, software, and adapted files.
+   Third-party texts and software bundled in individual tasks keep their own
+   licenses; see LICENSES.md and each task's SOURCES.md. Files adapted from
+   Terminal-Bench-Science keep their Apache-2.0 notices as listed below.
 
 -------------------------------------------------------------------------------
 Terminal-Bench-Science and harbor-framework/benchmark-template

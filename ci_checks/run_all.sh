@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # SeekBench: run every static check over a set of task directories.
 #
 # Usage: ci_checks/run_all.sh [task_dir ...]

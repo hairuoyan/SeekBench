@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # SeekBench ci_checks shared helper: minimal Dockerfile instruction parser.
 # Joins backslash continuations, drops comment lines and parser directives,
 # yields (first_line_number, INSTRUCTION, argument_string).

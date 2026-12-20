@@ -206,7 +206,9 @@ def build(repo: Path, output: Path, version: str) -> dict:
 def card(version: str, rows: list, categories: dict) -> str:
     return f'''---
 pretty_name: SeekBench
-license: apache-2.0
+license: other
+license_name: mitnc-1.0
+license_link: LICENSE
 language:
   - en
   - zh
@@ -264,9 +266,11 @@ enter later training corpora. `knowledge_gap_status` is therefore `historical_ev
 model-specific controls establish otherwise. Frozen releases remain reproducible; new tasks and refreshed
 assessments belong to new releases. See [DATASET_LIFECYCLE.md](DATASET_LIFECYCLE.md).
 
-Task authors' material is Apache-2.0. Bundled source texts and software retain their original licenses;
-see [LICENSES.md](LICENSES.md) and each task's SOURCES.md. The root license does not relicense third-party
-packages. Source-retention items explicitly marked pending in those documents remain pending here.
+Task authors' material is licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`)** ([`LICENSE`](LICENSE));
+commits published before the license change remain available under Apache-2.0 (see [`NOTICE`](NOTICE)).
+Bundled source texts and software retain their original licenses; see [LICENSES.md](LICENSES.md) and each
+task's SOURCES.md. The root license does not relicense third-party packages. Source-retention items explicitly
+marked pending in those documents remain pending here.
 
 No model trajectories, account credentials, internal development logs or local workspace paths are
 added by the packaging tool. This draft was prepared locally; the tool performs no network upload.

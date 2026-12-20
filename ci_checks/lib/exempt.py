@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """SeekBench ci_checks shared helper: exemptions and the default task list.
 
 One implementation of the exemption rule for every check

@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # SeekBench ci_checks shared helper (sourced by check-*.sh).
 #
 # Contract implemented here (Docs: TASK_REVIEW_AUTOMATION.md#contract):
